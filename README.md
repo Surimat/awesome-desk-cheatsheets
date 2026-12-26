@@ -2,15 +2,16 @@
 
 > Curated, automatically updated index of free browser-based utilities and zero-fluff desk cheat sheets from [**DeskCheatSheet**](https://deskcheatsheet.pages.dev/) covering Excel formulas, Google Sheets, Windows 11 PowerShell fixes, SQL & Regex, VS Code & Terminal, and practical workplace AI prompts.
 
-**Live Directory:** [https://deskcheatsheet.pages.dev/](https://deskcheatsheet.pages.dev/) · **10 Interactive Tools** · **26 Copy-Paste Cheat Sheets** · **5 Categories** · **100% Client-Side (No Login Required)**
+**Live Directory:** [https://deskcheatsheet.pages.dev/](https://deskcheatsheet.pages.dev/) · **11 Interactive Tools** · **30 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
 
 ## Contents
 
 - [Free Browser-Based Interactive Tools](#free-browser-based-interactive-tools)
 - [Excel Formulas (8)](#excel-formulas)
-- [Windows 11 Fixes & PowerShell (7)](#windows-11-fixes-powershell)
-- [SQL & Regex (1)](#sql-regex)
-- [VS Code & Terminal (1)](#vs-code-terminal)
+- [Google Sheets (1)](#google-sheets)
+- [Windows 11 Fixes & PowerShell (8)](#windows-11-fixes-powershell)
+- [SQL & Regex (2)](#sql-regex)
+- [VS Code & Terminal (2)](#vs-code-terminal)
 - [Workplace AI Prompts (9)](#workplace-ai-prompts)
 - [RSS Feeds, Sitemap & LLM Index](#rss-feeds-sitemap--llm-index)
 
@@ -26,6 +27,7 @@ All utilities on [DeskCheatSheet Tools](https://deskcheatsheet.pages.dev/calcula
 | [**List to CSV Cleaner & Delimiter Formatter**](https://deskcheatsheet.pages.dev/calculators/list-to-csv-cleaner/) | `Excel` | Clean messy lists in seconds: strip blank lines, trim spaces, remove duplicates, sort items, and join with commas, semicolons, pipes, or SQL-ready quotes. |
 | [**Percentage Calculator & Excel Formula Helper**](https://deskcheatsheet.pages.dev/calculators/percentage-calculator/) | `Excel` | Compute X% of Y, share of total, percentage increase/decrease, discounts, markups, and reverse tax with live Excel formulas. |
 | [**VLOOKUP to XLOOKUP Formula Converter**](https://deskcheatsheet.pages.dev/calculators/vlookup-to-xlookup-converter/) | `Excel` | Convert any Excel VLOOKUP formula into a clean, modern XLOOKUP formula instantly — with column range calculation, IFERROR unwrapping, argument breakdown, and 1-click copy. |
+| [**Google Sheets QUERY Formula Builder & Syntax Helper**](https://deskcheatsheet.pages.dev/calculators/google-sheets-query-formula-builder/) | `Google Sheets` | Build error-free Google Sheets =QUERY() formulas with visual SELECT, WHERE, GROUP BY, ORDER BY, LIMIT, date literals, and IMPORTRANGE wrapping. |
 | [**Monitor PPI & Windows 11 Scaling Calculator**](https://deskcheatsheet.pages.dev/calculators/monitor-ppi-scaling-calculator/) | `Windows 11` | Calculate exact monitor pixel density (PPI), dot pitch, physical dimensions, and the sharpest Windows 11 DPI scaling percentage for 24" 1080p, 27" 1440p, 32" 4K, and laptops. |
 | [**PC Power Consumption & Electricity Cost Calculator**](https://deskcheatsheet.pages.dev/calculators/pc-power-calculator/) | `Windows 11` | Calculate daily, monthly, and yearly electricity costs for any PC, gaming rig, or home server including PSU efficiency and monitor wattage. |
 | [**PC Power Supply (PSU) Wattage & Headroom Calculator**](https://deskcheatsheet.pages.dev/calculators/windows-11-psu-wattage-calculator/) | `Windows 11` | Calculate exact PC power supply wattage for gaming and workstation builds with transient spike headroom, 50-70% efficiency zone, and 80 PLUS guidance. |
@@ -46,6 +48,12 @@ _Copy-ready syntax tables, examples, and fixes for XLOOKUP, INDEX MATCH, SUMIFS,
 - [**SUMIFS and COUNTIFS Cheat Sheet: Multiple Criteria, Dates & Wildcards**](https://deskcheatsheet.pages.dev/articles/excel-sumifs-countifs-cheat-sheet/) — Quick reference for Excel SUMIFS and COUNTIFS with date range filters, exclusion operators (<>), partial text wildcards, and OR logic workarounds.
 - [**XLOOKUP in Excel: Complete Formula Cheat Sheet & Examples**](https://deskcheatsheet.pages.dev/articles/excel-xlookup-cheat-sheet/) — Master Excel XLOOKUP with copy-ready syntax tables, left lookups, multi-criteria formulas, wildcard matching, and instant #N/A fixes.
 
+## Google Sheets
+
+_Practical Google Sheets reference for QUERY, IMPORTRANGE, ARRAYFORMULA, REGEXEXTRACT, and formula troubleshooting._ — [Browse all Google Sheets guides](https://deskcheatsheet.pages.dev/google-sheets/)
+
+- [**Google Sheets QUERY Function Cheat Sheet: SELECT, WHERE, GROUP BY**](https://deskcheatsheet.pages.dev/articles/google-sheets-query-function-complete-cheat-sheet/) — Master the Google Sheets QUERY function with copy-ready examples of SELECT, WHERE, GROUP BY, and ORDER BY clauses for rapid data manipulation.
+
 ## Windows 11 Fixes & PowerShell
 
 _Safe PowerShell, Command Prompt, and Settings fixes for Update error codes, frozen taskbars, high RAM/CPU, Wi-Fi, Bluetooth, and audio._ — [Browse all Windows 11 Fixes & PowerShell guides](https://deskcheatsheet.pages.dev/windows-11/)
@@ -54,6 +62,7 @@ _Safe PowerShell, Command Prompt, and Settings fixes for Update error codes, fro
 - [**Fix Bluetooth Missing or Not Connecting in Windows 11**](https://deskcheatsheet.pages.dev/articles/windows-11-bluetooth-not-working-missing-fix/) — Fix missing or broken Bluetooth in Windows 11 fast. Restart bthserv, reset adapters in Device Manager, run PowerShell checks, and resolve pairing errors.
 - [**Fix Frozen or Unresponsive Taskbar in Windows 11 (Step-by-Step)**](https://deskcheatsheet.pages.dev/articles/windows-11-taskbar-frozen-fix/) — Unfreeze a stuck Windows 11 taskbar, Start menu, or system tray fast using Task Manager, Explorer restart, PowerShell package re-registration, and DISM/SFC.
 - [**Fix No Sound or Audio Not Working in Windows 11**](https://deskcheatsheet.pages.dev/articles/windows-11-audio-no-sound-fix/) — Fix silent speakers, dead headphones, and crackling audio in Windows 11 by verifying output devices, restarting Windows Audio services, disabling enhancements, and resetting drivers.
+- [**Fix Printer Offline or Stuck Queue in Windows 11 (Spooler Reset)**](https://deskcheatsheet.pages.dev/articles/windows-11-printer-offline-print-spooler-fix/) — Learn how to instantly fix printer offline errors and clear stuck print queues in Windows 11 using Print Spooler commands and PowerShell.
 - [**Fix Wi-Fi Connected But No Internet in Windows 11**](https://deskcheatsheet.pages.dev/articles/windows-11-wifi-connected-no-internet-fix/) — Fix Windows 11 'Connected, no internet' Wi-Fi errors fast using ipconfig, Winsock reset, custom DNS (1.1.1.1 / 8.8.8.8), and wireless adapter power fixes.
 - [**Fix Windows 11 Update Stuck or Failing (0x8007000d, 0x800f081f, 0x80240034)**](https://deskcheatsheet.pages.dev/articles/windows-11-update-stuck-error-0x8007000d/) — Resolve stuck downloads and Windows 11 Update error codes 0x8007000d, 0x800f081f, and 0x80240034 by resetting SoftwareDistribution, catroot2, DISM, and SFC.
 - [**Windows 11 Keyboard Shortcuts Cheat Sheet: Fast Office Reference**](https://deskcheatsheet.pages.dev/articles/windows-11-keyboard-shortcuts-cheat-sheet/) — Master essential Windows 11 keyboard shortcuts for window snapping, virtual desktops, screenshots, File Explorer, and fast Win+R Run commands.
@@ -63,12 +72,14 @@ _Safe PowerShell, Command Prompt, and Settings fixes for Update error codes, fro
 _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and copy-paste regular expressions._ — [Browse all SQL & Regex guides](https://deskcheatsheet.pages.dev/sql-regex/)
 
 - [**SQL JOINs Cheat Sheet: INNER, LEFT, RIGHT, FULL & Anti-Join Examples**](https://deskcheatsheet.pages.dev/articles/sql-joins-complete-cheat-sheet-examples/) — Master SQL JOINs with this copy-ready cheat sheet covering INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, and anti-join examples plus common pitfalls.
+- [**SQL Window Functions Cheat Sheet: ROW_NUMBER, RANK, LAG & Running Totals**](https://deskcheatsheet.pages.dev/articles/sql-window-functions-row-number-rank-lag-lead/) — Master SQL window functions quickly with this cheat sheet covering OVER, PARTITION BY, ROW_NUMBER, DENSE_RANK, LAG, and running totals.
 
 ## VS Code & Terminal
 
 _Fast keyboard shortcuts for VS Code plus safe one-liners for Git, Bash, PowerShell, SSH, Docker, chmod, and cron._ — [Browse all VS Code & Terminal guides](https://deskcheatsheet.pages.dev/dev-tools/)
 
 - [**VS Code Keyboard Shortcuts Cheat Sheet: Editing, Navigation & Multi-Cursor**](https://deskcheatsheet.pages.dev/articles/vs-code-keyboard-shortcuts-cheat-sheet-windows-mac/) — Master VS Code keyboard shortcuts for Windows, Linux, and macOS with verified tables for navigation, line editing, multi-cursor selection, and keybindings.
+- [**VS Code Multi-Cursor & Column Editing Cheat Sheet (Edit 100 Lines Fast)**](https://deskcheatsheet.pages.dev/articles/vs-code-multi-cursor-column-selection-guide/) — Master VS Code multi-cursor editing, column selections, and keyboard shortcuts to edit 100 lines at once. Speed up your coding workflow instantly.
 
 ## Workplace AI Prompts
 
@@ -101,4 +112,4 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 ---
 
 _Automatically synced from [DeskCheatSheet](https://deskcheatsheet.pages.dev/) on 2026-12-26 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.pages.dev/contact/)._
-<!-- deskcheatsheet-catalog-hash:0124317964b02f7e -->
+<!-- deskcheatsheet-catalog-hash:f714fd3570cb7a5a -->
