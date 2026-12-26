@@ -2,16 +2,16 @@
 
 > Curated, automatically updated index of free browser-based utilities and zero-fluff desk cheat sheets from [**DeskCheatSheet**](https://deskcheatsheet.pages.dev/) covering Excel formulas, Google Sheets, Windows 11 PowerShell fixes, SQL & Regex, VS Code & Terminal, and practical workplace AI prompts.
 
-**Live Directory:** [https://deskcheatsheet.pages.dev/](https://deskcheatsheet.pages.dev/) · **12 Interactive Tools** · **34 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
+**Live Directory:** [https://deskcheatsheet.pages.dev/](https://deskcheatsheet.pages.dev/) · **13 Interactive Tools** · **38 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
 
 ## Contents
 
 - [Free Browser-Based Interactive Tools](#free-browser-based-interactive-tools)
 - [Excel Formulas (9)](#excel-formulas)
-- [Google Sheets (2)](#google-sheets)
-- [Windows 11 Fixes & PowerShell (8)](#windows-11-fixes-powershell)
-- [SQL & Regex (3)](#sql-regex)
-- [VS Code & Terminal (3)](#vs-code-terminal)
+- [Google Sheets (3)](#google-sheets)
+- [Windows 11 Fixes & PowerShell (9)](#windows-11-fixes-powershell)
+- [SQL & Regex (4)](#sql-regex)
+- [VS Code & Terminal (4)](#vs-code-terminal)
 - [Workplace AI Prompts (9)](#workplace-ai-prompts)
 - [RSS Feeds, Sitemap & LLM Index](#rss-feeds-sitemap--llm-index)
 
@@ -34,6 +34,7 @@ All utilities on [DeskCheatSheet Tools](https://deskcheatsheet.pages.dev/calcula
 | [**Windows 11 IPv4 Subnet & CIDR Calculator (With PowerShell Command)**](https://deskcheatsheet.pages.dev/calculators/windows-11-subnet-cidr-ip-calculator/) | `Windows 11` | Calculate IPv4 subnet mask, wildcard mask, network, broadcast, and usable hosts. Generate a copy-ready Windows 11 PowerShell New-NetIPAddress command. |
 | [**Windows 11 Repair Script Builder (PowerShell & CMD)**](https://deskcheatsheet.pages.dev/calculators/windows-11-repair-script-builder/) | `Windows 11` | Build a custom, safe Windows 11 repair script for DISM, SFC, DNS/network reset, Update cache cleanup, and Explorer restart — copy or download .ps1/.bat. |
 | [**SQL Formatter, Beautifier & Query Clause Inspector**](https://deskcheatsheet.pages.dev/calculators/sql-formatter-beautifier-explain-helper/) | `SQL & Regex` | Free client-side SQL formatter and beautifier. Pretty-print queries, choose keyword case and indent size, extract tables, count JOINs, and get index hints. |
+| [**Cron Expression Builder, Human Explainer & Next Run Simulator**](https://deskcheatsheet.pages.dev/calculators/cron-expression-builder-explainer/) | `VS Code & Terminal` | Build, test, and explain standard 5-field cron expressions instantly. Translate cron strings to plain English and simulate the next 5 execution run timestamps. |
 | [**AI Token Counter & LLM API Cost Calculator**](https://deskcheatsheet.pages.dev/calculators/ai-token-cost-calculator/) | `AI Prompts` | Count words, characters, and LLM tokens for any prompt, and compare per-request and monthly API costs across Gemini, GPT-4o, Claude, and DeepSeek. |
 
 ## Excel Formulas
@@ -55,6 +56,7 @@ _Copy-ready syntax tables, examples, and fixes for XLOOKUP, INDEX MATCH, SUMIFS,
 _Practical Google Sheets reference for QUERY, IMPORTRANGE, ARRAYFORMULA, REGEXEXTRACT, and formula troubleshooting._ — [Browse all Google Sheets guides](https://deskcheatsheet.pages.dev/google-sheets/)
 
 - [**Fix Google Sheets QUERY Parse Error (Unable to Parse String)**](https://deskcheatsheet.pages.dev/articles/google-sheets-fix-query-parse-error-formula/) — Learn how to instantly fix the Google Sheets QUERY parse error, resolve unable to parse query string issues, and format dates and strings properly.
+- [**Google Sheets IMPORTRANGE Cheat Sheet: Combine Tabs & QUERY**](https://deskcheatsheet.pages.dev/articles/google-sheets-importrange-cheat-sheet-permissions/) — Master Google Sheets IMPORTRANGE with QUERY and VSTACK. Learn syntax, fix #REF! permission errors, and combine multiple sheets instantly.
 - [**Google Sheets QUERY Function Cheat Sheet: SELECT, WHERE, GROUP BY**](https://deskcheatsheet.pages.dev/articles/google-sheets-query-function-complete-cheat-sheet/) — Master the Google Sheets QUERY function with copy-ready examples of SELECT, WHERE, GROUP BY, and ORDER BY clauses for rapid data manipulation.
 
 ## Windows 11 Fixes & PowerShell
@@ -69,12 +71,14 @@ _Safe PowerShell, Command Prompt, and Settings fixes for Update error codes, fro
 - [**Fix Wi-Fi Connected But No Internet in Windows 11**](https://deskcheatsheet.pages.dev/articles/windows-11-wifi-connected-no-internet-fix/) — Fix Windows 11 'Connected, no internet' Wi-Fi errors fast using ipconfig, Winsock reset, custom DNS (1.1.1.1 / 8.8.8.8), and wireless adapter power fixes.
 - [**Fix Windows 11 Update Stuck or Failing (0x8007000d, 0x800f081f, 0x80240034)**](https://deskcheatsheet.pages.dev/articles/windows-11-update-stuck-error-0x8007000d/) — Resolve stuck downloads and Windows 11 Update error codes 0x8007000d, 0x800f081f, and 0x80240034 by resetting SoftwareDistribution, catroot2, DISM, and SFC.
 - [**Windows 11 Keyboard Shortcuts Cheat Sheet: Fast Office Reference**](https://deskcheatsheet.pages.dev/articles/windows-11-keyboard-shortcuts-cheat-sheet/) — Master essential Windows 11 keyboard shortcuts for window snapping, virtual desktops, screenshots, File Explorer, and fast Win+R Run commands.
+- [**Windows 11 SFC & DISM Repair Cheat Sheet: Fix Corrupted System Files**](https://deskcheatsheet.pages.dev/articles/windows-11-sfc-dism-corrupted-system-files-fix/) — Master Windows 11 system repair using sfc /scannow and DISM commands to quickly diagnose, isolate, and fix corrupted operating system files.
 
 ## SQL & Regex
 
 _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and copy-paste regular expressions._ — [Browse all SQL & Regex guides](https://deskcheatsheet.pages.dev/sql-regex/)
 
 - [**SQL CTE & WITH RECURSIVE Cheat Sheet: Clean Subqueries & Trees**](https://deskcheatsheet.pages.dev/articles/sql-cte-with-recursive-queries-cheat-sheet/) — Master SQL CTEs and WITH RECURSIVE queries with this copy-ready cheat sheet. Learn clean subqueries, hierarchical tree traversal, and best practices.
+- [**SQL GROUP BY, HAVING, ROLLUP & Conditional Aggregation Cheat Sheet**](https://deskcheatsheet.pages.dev/articles/sql-group-by-having-rollup-cheat-sheet/) — Master advanced SQL aggregation using GROUP BY, HAVING filters, ROLLUP subtotals, and conditional CASE WHEN metrics for efficient reporting.
 - [**SQL JOINs Cheat Sheet: INNER, LEFT, RIGHT, FULL & Anti-Join Examples**](https://deskcheatsheet.pages.dev/articles/sql-joins-complete-cheat-sheet-examples/) — Master SQL JOINs with this copy-ready cheat sheet covering INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, and anti-join examples plus common pitfalls.
 - [**SQL Window Functions Cheat Sheet: ROW_NUMBER, RANK, LAG & Running Totals**](https://deskcheatsheet.pages.dev/articles/sql-window-functions-row-number-rank-lag-lead/) — Master SQL window functions quickly with this cheat sheet covering OVER, PARTITION BY, ROW_NUMBER, DENSE_RANK, LAG, and running totals.
 
@@ -82,6 +86,7 @@ _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and c
 
 _Fast keyboard shortcuts for VS Code plus safe one-liners for Git, Bash, PowerShell, SSH, Docker, chmod, and cron._ — [Browse all VS Code & Terminal guides](https://deskcheatsheet.pages.dev/dev-tools/)
 
+- [**Git Everyday Commands Cheat Sheet: Branch, Stash, Rebase & Log**](https://deskcheatsheet.pages.dev/articles/git-commands-cheat-sheet-everyday-workflow/) — Master everyday Git workflows with this zero-fluff cheat sheet covering branch management, stashing, interactive rebasing, log filtering, and cherry-picking.
 - [**VS Code Keyboard Shortcuts Cheat Sheet: Editing, Navigation & Multi-Cursor**](https://deskcheatsheet.pages.dev/articles/vs-code-keyboard-shortcuts-cheat-sheet-windows-mac/) — Master VS Code keyboard shortcuts for Windows, Linux, and macOS with verified tables for navigation, line editing, multi-cursor selection, and keybindings.
 - [**VS Code Multi-Cursor & Column Editing Cheat Sheet (Edit 100 Lines Fast)**](https://deskcheatsheet.pages.dev/articles/vs-code-multi-cursor-column-selection-guide/) — Master VS Code multi-cursor editing, column selections, and keyboard shortcuts to edit 100 lines at once. Speed up your coding workflow instantly.
 - [**VS Code Terminal, Git & Debugging Shortcuts Cheat Sheet**](https://deskcheatsheet.pages.dev/articles/vs-code-integrated-terminal-debugging-shortcuts/) — Master VS Code with this high-density cheat sheet for integrated terminal management, Git shortcuts, and advanced launch.json debugging.
@@ -117,4 +122,4 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 ---
 
 _Automatically synced from [DeskCheatSheet](https://deskcheatsheet.pages.dev/) on 2026-12-26 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.pages.dev/contact/)._
-<!-- deskcheatsheet-catalog-hash:b0f152291fa14a4a -->
+<!-- deskcheatsheet-catalog-hash:3ab2fc1f87ad5e56 -->
