@@ -2,15 +2,15 @@
 
 > Curated, automatically updated index of free browser-based utilities and zero-fluff desk cheat sheets from [**DeskCheatSheet**](https://deskcheatsheet.pages.dev/) covering Excel formulas, Google Sheets, Windows 11 PowerShell fixes, SQL & Regex, VS Code & Terminal, and practical workplace AI prompts.
 
-**Live Directory:** [https://deskcheatsheet.pages.dev/](https://deskcheatsheet.pages.dev/) · **13 Interactive Tools** · **38 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
+**Live Directory:** [https://deskcheatsheet.pages.dev/](https://deskcheatsheet.pages.dev/) · **13 Interactive Tools** · **40 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
 
 ## Contents
 
 - [Free Browser-Based Interactive Tools](#free-browser-based-interactive-tools)
 - [Excel Formulas (9)](#excel-formulas)
-- [Google Sheets (3)](#google-sheets)
+- [Google Sheets (4)](#google-sheets)
 - [Windows 11 Fixes & PowerShell (9)](#windows-11-fixes-powershell)
-- [SQL & Regex (4)](#sql-regex)
+- [SQL & Regex (5)](#sql-regex)
 - [VS Code & Terminal (4)](#vs-code-terminal)
 - [Workplace AI Prompts (9)](#workplace-ai-prompts)
 - [RSS Feeds, Sitemap & LLM Index](#rss-feeds-sitemap--llm-index)
@@ -35,7 +35,7 @@ All utilities on [DeskCheatSheet Tools](https://deskcheatsheet.pages.dev/calcula
 | [**Windows 11 Repair Script Builder (PowerShell & CMD)**](https://deskcheatsheet.pages.dev/calculators/windows-11-repair-script-builder/) | `Windows 11` | Build a custom, safe Windows 11 repair script for DISM, SFC, DNS/network reset, Update cache cleanup, and Explorer restart — copy or download .ps1/.bat. |
 | [**SQL Formatter, Beautifier & Query Clause Inspector**](https://deskcheatsheet.pages.dev/calculators/sql-formatter-beautifier-explain-helper/) | `SQL & Regex` | Free client-side SQL formatter and beautifier. Pretty-print queries, choose keyword case and indent size, extract tables, count JOINs, and get index hints. |
 | [**Cron Expression Builder, Human Explainer & Next Run Simulator**](https://deskcheatsheet.pages.dev/calculators/cron-expression-builder-explainer/) | `VS Code & Terminal` | Build, test, and explain standard 5-field cron expressions instantly. Translate cron strings to plain English and simulate the next 5 execution run timestamps. |
-| [**AI Token Counter & LLM API Cost Calculator**](https://deskcheatsheet.pages.dev/calculators/ai-token-cost-calculator/) | `AI Prompts` | Count words, characters, and LLM tokens for any prompt, and compare per-request and monthly API costs across Gemini, GPT-4o, Claude, and DeepSeek. |
+| [**AI Token Counter & LLM API Cost Calculator**](https://deskcheatsheet.pages.dev/calculators/ai-token-cost-calculator/) | `AI Prompts` | Count words, characters, and LLM tokens for any prompt, compare late-2026 OpenAI, Claude, and Gemini API costs, or enter custom per-1M rates. |
 
 ## Excel Formulas
 
@@ -55,6 +55,7 @@ _Copy-ready syntax tables, examples, and fixes for XLOOKUP, INDEX MATCH, SUMIFS,
 
 _Practical Google Sheets reference for QUERY, IMPORTRANGE, ARRAYFORMULA, REGEXEXTRACT, and formula troubleshooting._ — [Browse all Google Sheets guides](https://deskcheatsheet.pages.dev/google-sheets/)
 
+- [**Fix Google Sheets IMPORTRANGE Internal Error, #REF! & Stuck Loading**](https://deskcheatsheet.pages.dev/articles/google-sheets-fix-importrange-internal-error-ref/) — Resolve Google Sheets IMPORTRANGE internal error, #REF!, and stuck Loading states with quick fixes, cell-limit checks, and Query workarounds.
 - [**Fix Google Sheets QUERY Parse Error (Unable to Parse String)**](https://deskcheatsheet.pages.dev/articles/google-sheets-fix-query-parse-error-formula/) — Learn how to instantly fix the Google Sheets QUERY parse error, resolve unable to parse query string issues, and format dates and strings properly.
 - [**Google Sheets IMPORTRANGE Cheat Sheet: Combine Tabs & QUERY**](https://deskcheatsheet.pages.dev/articles/google-sheets-importrange-cheat-sheet-permissions/) — Master Google Sheets IMPORTRANGE with QUERY and VSTACK. Learn syntax, fix #REF! permission errors, and combine multiple sheets instantly.
 - [**Google Sheets QUERY Function Cheat Sheet: SELECT, WHERE, GROUP BY**](https://deskcheatsheet.pages.dev/articles/google-sheets-query-function-complete-cheat-sheet/) — Master the Google Sheets QUERY function with copy-ready examples of SELECT, WHERE, GROUP BY, and ORDER BY clauses for rapid data manipulation.
@@ -77,6 +78,7 @@ _Safe PowerShell, Command Prompt, and Settings fixes for Update error codes, fro
 
 _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and copy-paste regular expressions._ — [Browse all SQL & Regex guides](https://deskcheatsheet.pages.dev/sql-regex/)
 
+- [**Find and Delete Duplicate Rows in SQL (PostgreSQL, MySQL & SQL Server)**](https://deskcheatsheet.pages.dev/articles/sql-remove-find-duplicate-rows-cheat-sheet/) — Master how to find and delete duplicate rows in PostgreSQL, MySQL, and SQL Server using ROW_NUMBER, PARTITION BY, ctid, and more.
 - [**SQL CTE & WITH RECURSIVE Cheat Sheet: Clean Subqueries & Trees**](https://deskcheatsheet.pages.dev/articles/sql-cte-with-recursive-queries-cheat-sheet/) — Master SQL CTEs and WITH RECURSIVE queries with this copy-ready cheat sheet. Learn clean subqueries, hierarchical tree traversal, and best practices.
 - [**SQL GROUP BY, HAVING, ROLLUP & Conditional Aggregation Cheat Sheet**](https://deskcheatsheet.pages.dev/articles/sql-group-by-having-rollup-cheat-sheet/) — Master advanced SQL aggregation using GROUP BY, HAVING filters, ROLLUP subtotals, and conditional CASE WHEN metrics for efficient reporting.
 - [**SQL JOINs Cheat Sheet: INNER, LEFT, RIGHT, FULL & Anti-Join Examples**](https://deskcheatsheet.pages.dev/articles/sql-joins-complete-cheat-sheet-examples/) — Master SQL JOINs with this copy-ready cheat sheet covering INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, and anti-join examples plus common pitfalls.
@@ -87,7 +89,7 @@ _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and c
 _Fast keyboard shortcuts for VS Code plus safe one-liners for Git, Bash, PowerShell, SSH, Docker, chmod, and cron._ — [Browse all VS Code & Terminal guides](https://deskcheatsheet.pages.dev/dev-tools/)
 
 - [**Git Everyday Commands Cheat Sheet: Branch, Stash, Rebase & Log**](https://deskcheatsheet.pages.dev/articles/git-commands-cheat-sheet-everyday-workflow/) — Master everyday Git workflows with this zero-fluff cheat sheet covering branch management, stashing, interactive rebasing, log filtering, and cherry-picking.
-- [**VS Code Keyboard Shortcuts Cheat Sheet: Editing, Navigation & Multi-Cursor**](https://deskcheatsheet.pages.dev/articles/vs-code-keyboard-shortcuts-cheat-sheet-windows-mac/) — Master VS Code keyboard shortcuts for Windows, Linux, and macOS with verified tables for navigation, line editing, multi-cursor selection, and keybindings.
+- [**VS Code Keyboard Shortcuts Cheat Sheet: Editing, Navigation & Multi-Cursor**](https://deskcheatsheet.pages.dev/articles/vs-code-keyboard-shortcuts-cheat-sheet-windows-mac/) — Master VS Code keyboard shortcuts for Windows, Linux, and macOS with copy-ready tables for navigation, line editing, multi-cursor selection, and keybindings.
 - [**VS Code Multi-Cursor & Column Editing Cheat Sheet (Edit 100 Lines Fast)**](https://deskcheatsheet.pages.dev/articles/vs-code-multi-cursor-column-selection-guide/) — Master VS Code multi-cursor editing, column selections, and keyboard shortcuts to edit 100 lines at once. Speed up your coding workflow instantly.
 - [**VS Code Terminal, Git & Debugging Shortcuts Cheat Sheet**](https://deskcheatsheet.pages.dev/articles/vs-code-integrated-terminal-debugging-shortcuts/) — Master VS Code with this high-density cheat sheet for integrated terminal management, Git shortcuts, and advanced launch.json debugging.
 
@@ -121,5 +123,5 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 
 ---
 
-_Automatically synced from [DeskCheatSheet](https://deskcheatsheet.pages.dev/) on 2026-12-26 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.pages.dev/contact/)._
-<!-- deskcheatsheet-catalog-hash:3ab2fc1f87ad5e56 -->
+_Automatically synced from [DeskCheatSheet](https://deskcheatsheet.pages.dev/) on 2026-12-27 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.pages.dev/contact/)._
+<!-- deskcheatsheet-catalog-hash:a951b770146b35da -->
