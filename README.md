@@ -2,16 +2,16 @@
 
 > Curated, automatically updated index of free browser-based utilities and zero-fluff desk cheat sheets from [**DeskCheatSheet**](https://deskcheatsheet.pages.dev/) covering Excel formulas, Google Sheets, Windows 11 PowerShell fixes, SQL & Regex, VS Code & Terminal, and practical workplace AI prompts.
 
-**Live Directory:** [https://deskcheatsheet.pages.dev/](https://deskcheatsheet.pages.dev/) · **13 Interactive Tools** · **40 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
+**Live Directory:** [https://deskcheatsheet.pages.dev/](https://deskcheatsheet.pages.dev/) · **13 Interactive Tools** · **42 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
 
 ## Contents
 
 - [Free Browser-Based Interactive Tools](#free-browser-based-interactive-tools)
 - [Excel Formulas (9)](#excel-formulas)
-- [Google Sheets (4)](#google-sheets)
+- [Google Sheets (5)](#google-sheets)
 - [Windows 11 Fixes & PowerShell (9)](#windows-11-fixes-powershell)
 - [SQL & Regex (5)](#sql-regex)
-- [VS Code & Terminal (4)](#vs-code-terminal)
+- [VS Code & Terminal (5)](#vs-code-terminal)
 - [Workplace AI Prompts (9)](#workplace-ai-prompts)
 - [RSS Feeds, Sitemap & LLM Index](#rss-feeds-sitemap--llm-index)
 
@@ -34,7 +34,7 @@ All utilities on [DeskCheatSheet Tools](https://deskcheatsheet.pages.dev/calcula
 | [**Windows 11 IPv4 Subnet & CIDR Calculator (With PowerShell Command)**](https://deskcheatsheet.pages.dev/calculators/windows-11-subnet-cidr-ip-calculator/) | `Windows 11` | Calculate IPv4 subnet mask, wildcard mask, network, broadcast, and usable hosts. Generate a copy-ready Windows 11 PowerShell New-NetIPAddress command. |
 | [**Windows 11 Repair Script Builder (PowerShell & CMD)**](https://deskcheatsheet.pages.dev/calculators/windows-11-repair-script-builder/) | `Windows 11` | Build a custom, safe Windows 11 repair script for DISM, SFC, DNS/network reset, Update cache cleanup, and Explorer restart — copy or download .ps1/.bat. |
 | [**SQL Formatter, Beautifier & Query Clause Inspector**](https://deskcheatsheet.pages.dev/calculators/sql-formatter-beautifier-explain-helper/) | `SQL & Regex` | Free client-side SQL formatter and beautifier. Pretty-print queries, choose keyword case and indent size, extract tables, count JOINs, and get index hints. |
-| [**Cron Expression Builder, Human Explainer & Next Run Simulator**](https://deskcheatsheet.pages.dev/calculators/cron-expression-builder-explainer/) | `VS Code & Terminal` | Build, test, and explain standard 5-field cron expressions instantly. Translate cron strings to plain English and simulate the next 5 execution run timestamps. |
+| [**Cron Expression Builder, Human Explainer & Next Run Simulator**](https://deskcheatsheet.pages.dev/calculators/cron-expression-builder-explainer/) | `VS Code & Terminal` | Build, test, and explain 5-field cron expressions instantly. Translate cron strings to plain English and simulate the next 5 execution timestamps. |
 | [**AI Token Counter & LLM API Cost Calculator**](https://deskcheatsheet.pages.dev/calculators/ai-token-cost-calculator/) | `AI Prompts` | Count words, characters, and LLM tokens for any prompt, compare late-2026 OpenAI, Claude, and Gemini API costs, or enter custom per-1M rates. |
 
 ## Excel Formulas
@@ -57,6 +57,7 @@ _Practical Google Sheets reference for QUERY, IMPORTRANGE, ARRAYFORMULA, REGEXEX
 
 - [**Fix Google Sheets IMPORTRANGE Internal Error, #REF! & Stuck Loading**](https://deskcheatsheet.pages.dev/articles/google-sheets-fix-importrange-internal-error-ref/) — Resolve Google Sheets IMPORTRANGE internal error, #REF!, and stuck Loading states with quick fixes, cell-limit checks, and Query workarounds.
 - [**Fix Google Sheets QUERY Parse Error (Unable to Parse String)**](https://deskcheatsheet.pages.dev/articles/google-sheets-fix-query-parse-error-formula/) — Learn how to instantly fix the Google Sheets QUERY parse error, resolve unable to parse query string issues, and format dates and strings properly.
+- [**Google Sheets ARRAYFORMULA Cheat Sheet: Auto-Fill, IF & Blank Guards**](https://deskcheatsheet.pages.dev/articles/google-sheets-arrayformula-complete-cheat-sheet/) — Master Google Sheets ARRAYFORMULA with blank-row guards, IF/VLOOKUP patterns, AND/OR math (* and +), and BYROW workarounds for non-array functions.
 - [**Google Sheets IMPORTRANGE Cheat Sheet: Combine Tabs & QUERY**](https://deskcheatsheet.pages.dev/articles/google-sheets-importrange-cheat-sheet-permissions/) — Master Google Sheets IMPORTRANGE with QUERY and VSTACK. Learn syntax, fix #REF! permission errors, and combine multiple sheets instantly.
 - [**Google Sheets QUERY Function Cheat Sheet: SELECT, WHERE, GROUP BY**](https://deskcheatsheet.pages.dev/articles/google-sheets-query-function-complete-cheat-sheet/) — Master the Google Sheets QUERY function with copy-ready examples of SELECT, WHERE, GROUP BY, and ORDER BY clauses for rapid data manipulation.
 
@@ -64,13 +65,13 @@ _Practical Google Sheets reference for QUERY, IMPORTRANGE, ARRAYFORMULA, REGEXEX
 
 _Safe PowerShell, Command Prompt, and Settings fixes for Update error codes, frozen taskbars, high RAM/CPU, Wi-Fi, Bluetooth, and audio._ — [Browse all Windows 11 Fixes & PowerShell guides](https://deskcheatsheet.pages.dev/windows-11/)
 
-- [**Fix 100% Disk, High CPU & RAM Usage in Windows 11**](https://deskcheatsheet.pages.dev/articles/windows-11-high-ram-cpu-usage-fix/) — Diagnose and fix high CPU, 100% disk spikes, and runaway memory usage in Windows 11 with a culprit table, startup cleanup, SysMain checks, and PowerShell commands.
+- [**Fix 100% Disk, High CPU & RAM Usage in Windows 11**](https://deskcheatsheet.pages.dev/articles/windows-11-high-ram-cpu-usage-fix/) — Diagnose and fix high CPU, 100% disk spikes, and high RAM usage in Windows 11 with a culprit table, startup cleanup, SysMain, and PowerShell fixes.
 - [**Fix Bluetooth Missing or Not Connecting in Windows 11**](https://deskcheatsheet.pages.dev/articles/windows-11-bluetooth-not-working-missing-fix/) — Fix missing or broken Bluetooth in Windows 11 fast. Restart bthserv, reset adapters in Device Manager, run PowerShell checks, and resolve pairing errors.
-- [**Fix Frozen or Unresponsive Taskbar in Windows 11 (Step-by-Step)**](https://deskcheatsheet.pages.dev/articles/windows-11-taskbar-frozen-fix/) — Unfreeze a stuck Windows 11 taskbar, Start menu, or system tray fast using Task Manager, Explorer restart, PowerShell package re-registration, and DISM/SFC.
+- [**Fix Frozen or Unresponsive Taskbar in Windows 11 (Step-by-Step)**](https://deskcheatsheet.pages.dev/articles/windows-11-taskbar-frozen-fix/) — Unfreeze a stuck Windows 11 taskbar, Start menu, or system tray using Task Manager, Explorer restart, PowerShell package reset, and DISM/SFC.
 - [**Fix No Sound or Audio Not Working in Windows 11**](https://deskcheatsheet.pages.dev/articles/windows-11-audio-no-sound-fix/) — Fix silent speakers, dead headphones, and crackling audio in Windows 11 by checking output devices, restarting audio services, and resetting drivers.
 - [**Fix Printer Offline or Stuck Queue in Windows 11 (Spooler Reset)**](https://deskcheatsheet.pages.dev/articles/windows-11-printer-offline-print-spooler-fix/) — Learn how to instantly fix printer offline errors and clear stuck print queues in Windows 11 using Print Spooler commands and PowerShell.
 - [**Fix Wi-Fi Connected But No Internet in Windows 11**](https://deskcheatsheet.pages.dev/articles/windows-11-wifi-connected-no-internet-fix/) — Fix Windows 11 'Connected, no internet' Wi-Fi errors fast using ipconfig, Winsock reset, custom DNS (1.1.1.1 / 8.8.8.8), and wireless adapter power fixes.
-- [**Fix Windows 11 Update Stuck or Failing (0x8007000d, 0x800f081f, 0x80240034)**](https://deskcheatsheet.pages.dev/articles/windows-11-update-stuck-error-0x8007000d/) — Resolve stuck downloads and Windows 11 Update error codes 0x8007000d, 0x800f081f, and 0x80240034 by resetting SoftwareDistribution, catroot2, DISM, and SFC.
+- [**Fix Windows 11 Update Stuck or Failing (0x8007000d, 0x800f081f, 0x80240034)**](https://deskcheatsheet.pages.dev/articles/windows-11-update-stuck-error-0x8007000d/) — Resolve stuck downloads and Windows 11 Update errors 0x8007000d, 0x800f081f, and 0x80240034 by resetting SoftwareDistribution, catroot2, DISM, and SFC.
 - [**Windows 11 Keyboard Shortcuts Cheat Sheet: Fast Office Reference**](https://deskcheatsheet.pages.dev/articles/windows-11-keyboard-shortcuts-cheat-sheet/) — Master essential Windows 11 keyboard shortcuts for window snapping, virtual desktops, screenshots, File Explorer, and fast Win+R Run commands.
 - [**Windows 11 SFC & DISM Repair Cheat Sheet: Fix Corrupted System Files**](https://deskcheatsheet.pages.dev/articles/windows-11-sfc-dism-corrupted-system-files-fix/) — Master Windows 11 system repair using sfc /scannow and DISM commands to quickly diagnose, isolate, and fix corrupted operating system files.
 
@@ -88,8 +89,9 @@ _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and c
 
 _Fast keyboard shortcuts for VS Code plus safe one-liners for Git, Bash, PowerShell, SSH, Docker, chmod, and cron._ — [Browse all VS Code & Terminal guides](https://deskcheatsheet.pages.dev/dev-tools/)
 
-- [**Git Everyday Commands Cheat Sheet: Branch, Stash, Rebase & Log**](https://deskcheatsheet.pages.dev/articles/git-commands-cheat-sheet-everyday-workflow/) — Master everyday Git workflows with this zero-fluff cheat sheet covering branch management, stashing, interactive rebasing, log filtering, and cherry-picking.
-- [**VS Code Keyboard Shortcuts Cheat Sheet: Editing, Navigation & Multi-Cursor**](https://deskcheatsheet.pages.dev/articles/vs-code-keyboard-shortcuts-cheat-sheet-windows-mac/) — Master VS Code keyboard shortcuts for Windows, Linux, and macOS with copy-ready tables for navigation, line editing, multi-cursor selection, and keybindings.
+- [**Git Everyday Commands Cheat Sheet: Branch, Stash, Rebase & Log**](https://deskcheatsheet.pages.dev/articles/git-commands-cheat-sheet-everyday-workflow/) — Master everyday Git workflows with this concise cheat sheet covering branches, stashing, interactive rebasing, log filtering, and cherry-picking.
+- [**Git Undo Cheat Sheet: Soft Reset, Hard Reset, Revert & Reflog Recovery**](https://deskcheatsheet.pages.dev/articles/git-undo-commit-reset-revert-reflog-guide/) — Learn how to undo a Git commit safely using git reset --soft, git reset --hard, git revert, git restore --staged, and git reflog recovery commands.
+- [**VS Code Keyboard Shortcuts Cheat Sheet: Editing, Navigation & Multi-Cursor**](https://deskcheatsheet.pages.dev/articles/vs-code-keyboard-shortcuts-cheat-sheet-windows-mac/) — Master VS Code keyboard shortcuts for Windows, Linux, and macOS with tables for navigation, line editing, multi-cursor selection, and keybindings.
 - [**VS Code Multi-Cursor & Column Editing Cheat Sheet (Edit 100 Lines Fast)**](https://deskcheatsheet.pages.dev/articles/vs-code-multi-cursor-column-selection-guide/) — Master VS Code multi-cursor editing, column selections, and keyboard shortcuts to edit 100 lines at once. Speed up your coding workflow instantly.
 - [**VS Code Terminal, Git & Debugging Shortcuts Cheat Sheet**](https://deskcheatsheet.pages.dev/articles/vs-code-integrated-terminal-debugging-shortcuts/) — Master VS Code with this high-density cheat sheet for integrated terminal management, Git shortcuts, and advanced launch.json debugging.
 
@@ -99,11 +101,11 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 
 - [**AI Prompts for Client Proposals, Scopes of Work & Pricing Tiers**](https://deskcheatsheet.pages.dev/articles/ai-prompts-client-proposals-scope-of-work/) — Copy-ready AI prompts for writing client proposals, scope of work documents, milestones, Out of Scope clauses, and 3-tier pricing tables fast.
 - [**AI Prompts for Excel Formulas, Data Cleaning & Pivot Analysis**](https://deskcheatsheet.pages.dev/articles/ai-prompts-excel-data-analysis/) — Get bug-free Excel formulas, #N/A debugging, Power Query M steps, and KPI summaries from AI by specifying sheet layout, Excel version, and edge cases.
-- [**AI Prompts for Fast Research, PDF Summarization & Executive Briefs**](https://deskcheatsheet.pages.dev/articles/ai-prompts-research-summarization/) — Distill long PDFs, vendor proposals, and multi-source research into accurate comparison tables and 1-page decision memos with anti-hallucination AI prompts.
+- [**AI Prompts for Fast Research, PDF Summarization & Executive Briefs**](https://deskcheatsheet.pages.dev/articles/ai-prompts-research-summarization/) — Distill long PDFs, vendor proposals, and research into comparison tables and 1-page decision memos with copy-ready anti-hallucination AI prompts.
 - [**AI Prompts for Meeting Notes, Summaries & Action Item Trackers**](https://deskcheatsheet.pages.dev/articles/ai-prompts-meeting-notes-action-items/) — Turn messy meeting transcripts and bullet notes into clean action-item tables, decision logs, and stakeholder recap emails using structured AI prompts.
 - [**AI Prompts for Resume Tailoring, ATS Keywords & Cover Letters**](https://deskcheatsheet.pages.dev/articles/ai-prompts-resume-tailoring-cover-letters/) — Copy-ready AI prompts to tailor your resume to any job description, extract ATS keywords, rewrite bullets with STAR, and draft tight cover letters.
 - [**AI Prompts for Slide Decks, Presentations & Speaker Notes**](https://deskcheatsheet.pages.dev/articles/ai-prompts-for-slide-decks-presentations-speaker-notes/) — Copy-ready AI prompts for PowerPoint and Google Slides: build executive outlines, action titles, visual layouts, speaker notes, and tough Q&A prep fast.
-- [**AI Prompts for SOPs, Project Plans & Weekly Status Reports**](https://deskcheatsheet.pages.dev/articles/ai-prompts-project-planning-sop/) — Draft crystal-clear Standard Operating Procedures (SOPs), project milestone plans, RACI matrices, and RAG weekly status reports with ready-to-paste AI prompts.
+- [**AI Prompts for SOPs, Project Plans & Weekly Status Reports**](https://deskcheatsheet.pages.dev/articles/ai-prompts-project-planning-sop/) — Draft clear Standard Operating Procedures (SOPs), milestone plans, RACI matrices, and RAG weekly status reports with ready-to-paste AI prompts.
 - [**AI Prompts for SQL Queries, Joins, Debugging & Query Tuning**](https://deskcheatsheet.pages.dev/articles/ai-prompts-sql-queries-debugging-optimization/) — Copy-ready AI prompts for writing and debugging SQL queries, multi-table joins, CTE refactors, and EXPLAIN plan tuning with exact schema templates.
 - [**Work AI Prompts for Professional Emails: Follow-Ups, Declines & Escalations**](https://deskcheatsheet.pages.dev/articles/ai-prompts-professional-emails/) — Copy-paste workplace AI prompts for crisp follow-up emails, polite declines, executive updates, and calm client escalations — without robotic AI fluff.
 
@@ -124,4 +126,4 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 ---
 
 _Automatically synced from [DeskCheatSheet](https://deskcheatsheet.pages.dev/) on 2026-12-27 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.pages.dev/contact/)._
-<!-- deskcheatsheet-catalog-hash:a951b770146b35da -->
+<!-- deskcheatsheet-catalog-hash:b5340ae6bbf1c826 -->
