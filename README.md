@@ -2,16 +2,16 @@
 
 > Curated, automatically updated index of free browser-based utilities and zero-fluff desk cheat sheets from [**DeskCheatSheet**](https://deskcheatsheet.com/) covering Excel formulas, Google Sheets, Windows 11 PowerShell fixes, SQL & Regex, VS Code & Terminal, and practical workplace AI prompts.
 
-**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **14 Interactive Tools** · **44 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
+**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **15 Interactive Tools** · **46 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
 
 ## Contents
 
 - [Free Browser-Based Interactive Tools](#free-browser-based-interactive-tools)
 - [Excel Formulas (9)](#excel-formulas)
-- [Google Sheets (6)](#google-sheets)
+- [Google Sheets (7)](#google-sheets)
 - [Windows 11 Fixes & PowerShell (9)](#windows-11-fixes-powershell)
 - [SQL & Regex (6)](#sql-regex)
-- [VS Code & Terminal (5)](#vs-code-terminal)
+- [VS Code & Terminal (6)](#vs-code-terminal)
 - [Workplace AI Prompts (9)](#workplace-ai-prompts)
 - [RSS Feeds, Sitemap & LLM Index](#rss-feeds-sitemap--llm-index)
 
@@ -33,6 +33,7 @@ All utilities on [DeskCheatSheet Tools](https://deskcheatsheet.com/calculators/)
 | [**PC Power Supply (PSU) Wattage & Headroom Calculator**](https://deskcheatsheet.com/calculators/windows-11-psu-wattage-calculator/) | `Windows 11` | Calculate exact PC power supply wattage for gaming and workstation builds with transient spike headroom, 50-70% efficiency zone, and 80 PLUS guidance. |
 | [**Windows 11 IPv4 Subnet & CIDR Calculator (With PowerShell Command)**](https://deskcheatsheet.com/calculators/windows-11-subnet-cidr-ip-calculator/) | `Windows 11` | Calculate IPv4 subnet mask, wildcard mask, network, broadcast, and usable hosts. Generate a copy-ready Windows 11 PowerShell New-NetIPAddress command. |
 | [**Windows 11 Repair Script Builder (PowerShell & CMD)**](https://deskcheatsheet.com/calculators/windows-11-repair-script-builder/) | `Windows 11` | Build a custom, safe Windows 11 repair script for DISM, SFC, DNS/network reset, Update cache cleanup, and Explorer restart — copy or download .ps1/.bat. |
+| [**Regex Tester, Live Match Highlighter & Pattern Workbench**](https://deskcheatsheet.com/calculators/regex-tester-live-match-highlighter/) | `SQL & Regex` | Test regular expressions with live match highlighting, capture group tables, replacement preview, and copy-ready JavaScript, Python, and RE2 snippets. |
 | [**SQL Formatter, Beautifier & Query Clause Inspector**](https://deskcheatsheet.com/calculators/sql-formatter-beautifier-explain-helper/) | `SQL & Regex` | Free client-side SQL formatter and beautifier. Pretty-print queries, choose keyword case and indent size, extract tables, count JOINs, and get index hints. |
 | [**Cron Expression Builder, Human Explainer & Next Run Simulator**](https://deskcheatsheet.com/calculators/cron-expression-builder-explainer/) | `VS Code & Terminal` | Build, test, and explain 5-field cron expressions instantly. Translate cron strings to plain English and simulate the next 5 execution timestamps. |
 | [**JSON Formatter, Validator & JSON-to-CSV Converter**](https://deskcheatsheet.com/calculators/json-formatter-validator-csv-converter/) | `VS Code & Terminal` | Format, validate, minify JSON, and convert between JSON and RFC 4180 CSV securely in your browser with real-time diagnostics and metrics. |
@@ -62,6 +63,7 @@ _Practical Google Sheets reference for QUERY, IMPORTRANGE, ARRAYFORMULA, REGEXEX
 - [**Google Sheets ARRAYFORMULA Cheat Sheet: Auto-Fill, IF & Blank Guards**](https://deskcheatsheet.com/articles/google-sheets-arrayformula-complete-cheat-sheet/) — Master Google Sheets ARRAYFORMULA with blank-row guards, IF/VLOOKUP patterns, AND/OR math (* and +), and BYROW workarounds for non-array functions.
 - [**Google Sheets IMPORTRANGE Cheat Sheet: Combine Tabs & QUERY**](https://deskcheatsheet.com/articles/google-sheets-importrange-cheat-sheet-permissions/) — Master Google Sheets IMPORTRANGE with QUERY and VSTACK. Learn syntax, fix #REF! permission errors, and combine multiple sheets instantly.
 - [**Google Sheets QUERY Function Cheat Sheet: SELECT, WHERE, GROUP BY**](https://deskcheatsheet.com/articles/google-sheets-query-function-complete-cheat-sheet/) — Master the Google Sheets QUERY function with copy-ready examples of SELECT, WHERE, GROUP BY, and ORDER BY clauses for rapid data manipulation.
+- [**Google Sheets REGEXEXTRACT, REGEXMATCH & REGEXREPLACE Cheat Sheet**](https://deskcheatsheet.com/articles/google-sheets-regexextract-regexmatch-regexreplace-guide/) — Master Google Sheets REGEXEXTRACT, REGEXMATCH, and REGEXREPLACE with copy-ready RE2 patterns, capture group tips, and #N/A troubleshooting.
 
 ## Windows 11 Fixes & PowerShell
 
@@ -92,6 +94,7 @@ _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and c
 
 _Fast keyboard shortcuts for VS Code plus safe one-liners for Git, Bash, PowerShell, SSH, Docker, chmod, and cron._ — [Browse all VS Code & Terminal guides](https://deskcheatsheet.com/dev-tools/)
 
+- [**Fix Git Merge & Rebase Conflicts Fast: Step-by-Step CLI Guide**](https://deskcheatsheet.com/articles/git-merge-conflicts-resolution-cheat-sheet/) — Resolve Git merge and rebase conflicts fast from the CLI. Includes quick-reference table, ours vs theirs commands, abort options, and troubleshooting.
 - [**Git Everyday Commands Cheat Sheet: Branch, Stash, Rebase & Log**](https://deskcheatsheet.com/articles/git-commands-cheat-sheet-everyday-workflow/) — Master everyday Git workflows with this concise cheat sheet covering branches, stashing, interactive rebasing, log filtering, and cherry-picking.
 - [**Git Undo Cheat Sheet: Soft Reset, Hard Reset, Revert & Reflog Recovery**](https://deskcheatsheet.com/articles/git-undo-commit-reset-revert-reflog-guide/) — Learn how to undo a Git commit safely using git reset --soft, git reset --hard, git revert, git restore --staged, and git reflog recovery commands.
 - [**VS Code Keyboard Shortcuts Cheat Sheet: Editing, Navigation & Multi-Cursor**](https://deskcheatsheet.com/articles/vs-code-keyboard-shortcuts-cheat-sheet-windows-mac/) — Master VS Code keyboard shortcuts for Windows, Linux, and macOS with tables for navigation, line editing, multi-cursor selection, and keybindings.
@@ -129,4 +132,4 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 ---
 
 _Automatically synced from [DeskCheatSheet](https://deskcheatsheet.com/) on 2026-12-28 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.com/contact/)._
-<!-- deskcheatsheet-catalog-hash:6112baf35508ff38 -->
+<!-- deskcheatsheet-catalog-hash:19abaf05bc56abb7 -->
