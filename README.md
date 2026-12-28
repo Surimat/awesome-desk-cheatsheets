@@ -2,15 +2,15 @@
 
 > Curated, automatically updated index of free browser-based utilities and zero-fluff desk cheat sheets from [**DeskCheatSheet**](https://deskcheatsheet.com/) covering Excel formulas, Google Sheets, Windows 11 PowerShell fixes, SQL & Regex, VS Code & Terminal, and practical workplace AI prompts.
 
-**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **13 Interactive Tools** · **42 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
+**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **14 Interactive Tools** · **44 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
 
 ## Contents
 
 - [Free Browser-Based Interactive Tools](#free-browser-based-interactive-tools)
 - [Excel Formulas (9)](#excel-formulas)
-- [Google Sheets (5)](#google-sheets)
+- [Google Sheets (6)](#google-sheets)
 - [Windows 11 Fixes & PowerShell (9)](#windows-11-fixes-powershell)
-- [SQL & Regex (5)](#sql-regex)
+- [SQL & Regex (6)](#sql-regex)
 - [VS Code & Terminal (5)](#vs-code-terminal)
 - [Workplace AI Prompts (9)](#workplace-ai-prompts)
 - [RSS Feeds, Sitemap & LLM Index](#rss-feeds-sitemap--llm-index)
@@ -35,6 +35,7 @@ All utilities on [DeskCheatSheet Tools](https://deskcheatsheet.com/calculators/)
 | [**Windows 11 Repair Script Builder (PowerShell & CMD)**](https://deskcheatsheet.com/calculators/windows-11-repair-script-builder/) | `Windows 11` | Build a custom, safe Windows 11 repair script for DISM, SFC, DNS/network reset, Update cache cleanup, and Explorer restart — copy or download .ps1/.bat. |
 | [**SQL Formatter, Beautifier & Query Clause Inspector**](https://deskcheatsheet.com/calculators/sql-formatter-beautifier-explain-helper/) | `SQL & Regex` | Free client-side SQL formatter and beautifier. Pretty-print queries, choose keyword case and indent size, extract tables, count JOINs, and get index hints. |
 | [**Cron Expression Builder, Human Explainer & Next Run Simulator**](https://deskcheatsheet.com/calculators/cron-expression-builder-explainer/) | `VS Code & Terminal` | Build, test, and explain 5-field cron expressions instantly. Translate cron strings to plain English and simulate the next 5 execution timestamps. |
+| [**JSON Formatter, Validator & JSON-to-CSV Converter**](https://deskcheatsheet.com/calculators/json-formatter-validator-csv-converter/) | `VS Code & Terminal` | Format, validate, minify JSON, and convert between JSON and RFC 4180 CSV securely in your browser with real-time diagnostics and metrics. |
 | [**AI Token Counter & LLM API Cost Calculator**](https://deskcheatsheet.com/calculators/ai-token-cost-calculator/) | `AI Prompts` | Count words, characters, and LLM tokens for any prompt, compare late-2026 OpenAI, Claude, and Gemini API costs, or enter custom per-1M rates. |
 
 ## Excel Formulas
@@ -55,6 +56,7 @@ _Copy-ready syntax tables, examples, and fixes for XLOOKUP, INDEX MATCH, SUMIFS,
 
 _Practical Google Sheets reference for QUERY, IMPORTRANGE, ARRAYFORMULA, REGEXEXTRACT, and formula troubleshooting._ — [Browse all Google Sheets guides](https://deskcheatsheet.com/google-sheets/)
 
+- [**Fix Google Sheets #REF! Array Result Was Not Expanded Error**](https://deskcheatsheet.com/articles/google-sheets-fix-arrayformula-not-expanding-ref/) — Fix the Google Sheets #REF! Array result was not expanded error fast. Clear blocking cells, bound ARRAYFORMULA ranges, and resolve FILTER conflicts.
 - [**Fix Google Sheets IMPORTRANGE Internal Error, #REF! & Stuck Loading**](https://deskcheatsheet.com/articles/google-sheets-fix-importrange-internal-error-ref/) — Resolve Google Sheets IMPORTRANGE internal error, #REF!, and stuck Loading states with quick fixes, cell-limit checks, and Query workarounds.
 - [**Fix Google Sheets QUERY Parse Error (Unable to Parse String)**](https://deskcheatsheet.com/articles/google-sheets-fix-query-parse-error-formula/) — Learn how to instantly fix the Google Sheets QUERY parse error, resolve unable to parse query string issues, and format dates and strings properly.
 - [**Google Sheets ARRAYFORMULA Cheat Sheet: Auto-Fill, IF & Blank Guards**](https://deskcheatsheet.com/articles/google-sheets-arrayformula-complete-cheat-sheet/) — Master Google Sheets ARRAYFORMULA with blank-row guards, IF/VLOOKUP patterns, AND/OR math (* and +), and BYROW workarounds for non-array functions.
@@ -83,6 +85,7 @@ _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and c
 - [**SQL CTE & WITH RECURSIVE Cheat Sheet: Clean Subqueries & Trees**](https://deskcheatsheet.com/articles/sql-cte-with-recursive-queries-cheat-sheet/) — Master SQL CTEs and WITH RECURSIVE queries with this copy-ready cheat sheet. Learn clean subqueries, hierarchical tree traversal, and best practices.
 - [**SQL GROUP BY, HAVING, ROLLUP & Conditional Aggregation Cheat Sheet**](https://deskcheatsheet.com/articles/sql-group-by-having-rollup-cheat-sheet/) — Master advanced SQL aggregation using GROUP BY, HAVING filters, ROLLUP subtotals, and conditional CASE WHEN metrics for efficient reporting.
 - [**SQL JOINs Cheat Sheet: INNER, LEFT, RIGHT, FULL & Anti-Join Examples**](https://deskcheatsheet.com/articles/sql-joins-complete-cheat-sheet-examples/) — Master SQL JOINs with this copy-ready cheat sheet covering INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, and anti-join examples plus common pitfalls.
+- [**SQL NULL Handling Cheat Sheet: COALESCE, NULLIF & IS DISTINCT FROM**](https://deskcheatsheet.com/articles/sql-null-coalesce-nullif-three-valued-logic/) — Master SQL NULL handling with this concise guide to COALESCE, NULLIF, and IS DISTINCT FROM. Learn how to manage three-valued logic in your queries.
 - [**SQL Window Functions Cheat Sheet: ROW_NUMBER, RANK, LAG & Running Totals**](https://deskcheatsheet.com/articles/sql-window-functions-row-number-rank-lag-lead/) — Master SQL window functions quickly with this cheat sheet covering OVER, PARTITION BY, ROW_NUMBER, DENSE_RANK, LAG, and running totals.
 
 ## VS Code & Terminal
@@ -125,5 +128,5 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 
 ---
 
-_Automatically synced from [DeskCheatSheet](https://deskcheatsheet.com/) on 2026-12-27 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.com/contact/)._
-<!-- deskcheatsheet-catalog-hash:8784452991d88b08 -->
+_Automatically synced from [DeskCheatSheet](https://deskcheatsheet.com/) on 2026-12-28 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.com/contact/)._
+<!-- deskcheatsheet-catalog-hash:6112baf35508ff38 -->
