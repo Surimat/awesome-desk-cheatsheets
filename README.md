@@ -2,15 +2,15 @@
 
 > Curated, automatically updated index of free browser-based utilities and zero-fluff desk cheat sheets from [**DeskCheatSheet**](https://deskcheatsheet.com/) covering Excel formulas, Google Sheets, Windows 11 PowerShell fixes, SQL & Regex, VS Code & Terminal, and practical workplace AI prompts.
 
-**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **15 Interactive Tools** · **48 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
+**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **15 Interactive Tools** · **50 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
 
 ## Contents
 
 - [Free Browser-Based Interactive Tools](#free-browser-based-interactive-tools)
 - [Excel Formulas (9)](#excel-formulas)
-- [Google Sheets (7)](#google-sheets)
+- [Google Sheets (8)](#google-sheets)
 - [Windows 11 Fixes & PowerShell (9)](#windows-11-fixes-powershell)
-- [SQL & Regex (7)](#sql-regex)
+- [SQL & Regex (8)](#sql-regex)
 - [VS Code & Terminal (7)](#vs-code-terminal)
 - [Workplace AI Prompts (9)](#workplace-ai-prompts)
 - [RSS Feeds, Sitemap & LLM Index](#rss-feeds-sitemap--llm-index)
@@ -57,6 +57,7 @@ _Copy-ready syntax tables, examples, and fixes for XLOOKUP, INDEX MATCH, SUMIFS,
 
 _Practical Google Sheets reference for QUERY, IMPORTRANGE, ARRAYFORMULA, REGEXEXTRACT, and formula troubleshooting._ — [Browse all Google Sheets guides](https://deskcheatsheet.com/google-sheets/)
 
+- [**Fix Google Sheets #ERROR! Formula Parse Error (Commas vs Semicolons)**](https://deskcheatsheet.com/articles/google-sheets-fix-formula-parse-error-semicolon/) — Fix Google Sheets #ERROR! Formula parse error caused by commas vs semicolons. Compare locale syntax, adjust sheet settings, and replace separators safely.
 - [**Fix Google Sheets #REF! Array Result Was Not Expanded Error**](https://deskcheatsheet.com/articles/google-sheets-fix-arrayformula-not-expanding-ref/) — Fix the Google Sheets #REF! Array result was not expanded error fast. Clear blocking cells, bound ARRAYFORMULA ranges, and resolve FILTER conflicts.
 - [**Fix Google Sheets IMPORTRANGE Internal Error, #REF! & Stuck Loading**](https://deskcheatsheet.com/articles/google-sheets-fix-importrange-internal-error-ref/) — Resolve Google Sheets IMPORTRANGE internal error, #REF!, and stuck Loading states with quick fixes, cell-limit checks, and Query workarounds.
 - [**Fix Google Sheets QUERY Parse Error (Unable to Parse String)**](https://deskcheatsheet.com/articles/google-sheets-fix-query-parse-error-formula/) — Learn how to instantly fix the Google Sheets QUERY parse error, resolve unable to parse query string issues, and format dates and strings properly.
@@ -84,6 +85,7 @@ _Safe PowerShell, Command Prompt, and Settings fixes for Update error codes, fro
 _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and copy-paste regular expressions._ — [Browse all SQL & Regex guides](https://deskcheatsheet.com/sql-regex/)
 
 - [**Find and Delete Duplicate Rows in SQL (PostgreSQL, MySQL & SQL Server)**](https://deskcheatsheet.com/articles/sql-remove-find-duplicate-rows-cheat-sheet/) — Master how to find and delete duplicate rows in PostgreSQL, MySQL, and SQL Server using ROW_NUMBER, PARTITION BY, ctid, and more.
+- [**SQL CASE WHEN Cheat Sheet: Bucketing, Pivot Columns & NULL Safety**](https://deskcheatsheet.com/articles/sql-case-when-pivot-conditional-logic-guide/) — Copy-ready SQL CASE WHEN cheat sheet covering bucketing, conditional SUM pivot columns, NULL safety, and PostgreSQL 17/18 best practices.
 - [**SQL CTE & WITH RECURSIVE Cheat Sheet: Clean Subqueries & Trees**](https://deskcheatsheet.com/articles/sql-cte-with-recursive-queries-cheat-sheet/) — Master SQL CTEs and WITH RECURSIVE queries with this copy-ready cheat sheet. Learn clean subqueries, hierarchical tree traversal, and best practices.
 - [**SQL Date & Time Cheat Sheet: DATE_TRUNC, INTERVAL & DATEDIFF**](https://deskcheatsheet.com/articles/sql-date-time-functions-postgresql-mysql-tsql/) — Master SQL date and time functions across PostgreSQL, MySQL, and SQL Server with copy-ready DATE_TRUNC, INTERVAL, and DATEDIFF syntax.
 - [**SQL GROUP BY, HAVING, ROLLUP & Conditional Aggregation Cheat Sheet**](https://deskcheatsheet.com/articles/sql-group-by-having-rollup-cheat-sheet/) — Master advanced SQL aggregation using GROUP BY, HAVING filters, ROLLUP subtotals, and conditional CASE WHEN metrics for efficient reporting.
@@ -134,4 +136,4 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 ---
 
 _Automatically synced from [DeskCheatSheet](https://deskcheatsheet.com/) on 2026-12-29 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.com/contact/)._
-<!-- deskcheatsheet-catalog-hash:31dc28caab3a346c -->
+<!-- deskcheatsheet-catalog-hash:fad470aa65cbbb27 -->
