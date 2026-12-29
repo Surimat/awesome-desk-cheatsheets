@@ -2,7 +2,7 @@
 
 > Curated, automatically updated index of free browser-based utilities and zero-fluff desk cheat sheets from [**DeskCheatSheet**](https://deskcheatsheet.com/) covering Excel formulas, Google Sheets, Windows 11 PowerShell fixes, SQL & Regex, VS Code & Terminal, and practical workplace AI prompts.
 
-**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **15 Interactive Tools** · **46 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
+**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **15 Interactive Tools** · **48 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
 
 ## Contents
 
@@ -10,8 +10,8 @@
 - [Excel Formulas (9)](#excel-formulas)
 - [Google Sheets (7)](#google-sheets)
 - [Windows 11 Fixes & PowerShell (9)](#windows-11-fixes-powershell)
-- [SQL & Regex (6)](#sql-regex)
-- [VS Code & Terminal (6)](#vs-code-terminal)
+- [SQL & Regex (7)](#sql-regex)
+- [VS Code & Terminal (7)](#vs-code-terminal)
 - [Workplace AI Prompts (9)](#workplace-ai-prompts)
 - [RSS Feeds, Sitemap & LLM Index](#rss-feeds-sitemap--llm-index)
 
@@ -85,6 +85,7 @@ _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and c
 
 - [**Find and Delete Duplicate Rows in SQL (PostgreSQL, MySQL & SQL Server)**](https://deskcheatsheet.com/articles/sql-remove-find-duplicate-rows-cheat-sheet/) — Master how to find and delete duplicate rows in PostgreSQL, MySQL, and SQL Server using ROW_NUMBER, PARTITION BY, ctid, and more.
 - [**SQL CTE & WITH RECURSIVE Cheat Sheet: Clean Subqueries & Trees**](https://deskcheatsheet.com/articles/sql-cte-with-recursive-queries-cheat-sheet/) — Master SQL CTEs and WITH RECURSIVE queries with this copy-ready cheat sheet. Learn clean subqueries, hierarchical tree traversal, and best practices.
+- [**SQL Date & Time Cheat Sheet: DATE_TRUNC, INTERVAL & DATEDIFF**](https://deskcheatsheet.com/articles/sql-date-time-functions-postgresql-mysql-tsql/) — Master SQL date and time functions across PostgreSQL, MySQL, and SQL Server with copy-ready DATE_TRUNC, INTERVAL, and DATEDIFF syntax.
 - [**SQL GROUP BY, HAVING, ROLLUP & Conditional Aggregation Cheat Sheet**](https://deskcheatsheet.com/articles/sql-group-by-having-rollup-cheat-sheet/) — Master advanced SQL aggregation using GROUP BY, HAVING filters, ROLLUP subtotals, and conditional CASE WHEN metrics for efficient reporting.
 - [**SQL JOINs Cheat Sheet: INNER, LEFT, RIGHT, FULL & Anti-Join Examples**](https://deskcheatsheet.com/articles/sql-joins-complete-cheat-sheet-examples/) — Master SQL JOINs with this copy-ready cheat sheet covering INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, and anti-join examples plus common pitfalls.
 - [**SQL NULL Handling Cheat Sheet: COALESCE, NULLIF & IS DISTINCT FROM**](https://deskcheatsheet.com/articles/sql-null-coalesce-nullif-three-valued-logic/) — Master SQL NULL handling with this concise guide to COALESCE, NULLIF, and IS DISTINCT FROM. Learn how to manage three-valued logic in your queries.
@@ -97,6 +98,7 @@ _Fast keyboard shortcuts for VS Code plus safe one-liners for Git, Bash, PowerSh
 - [**Fix Git Merge & Rebase Conflicts Fast: Step-by-Step CLI Guide**](https://deskcheatsheet.com/articles/git-merge-conflicts-resolution-cheat-sheet/) — Resolve Git merge and rebase conflicts fast from the CLI. Includes quick-reference table, ours vs theirs commands, abort options, and troubleshooting.
 - [**Git Everyday Commands Cheat Sheet: Branch, Stash, Rebase & Log**](https://deskcheatsheet.com/articles/git-commands-cheat-sheet-everyday-workflow/) — Master everyday Git workflows with this concise cheat sheet covering branches, stashing, interactive rebasing, log filtering, and cherry-picking.
 - [**Git Undo Cheat Sheet: Soft Reset, Hard Reset, Revert & Reflog Recovery**](https://deskcheatsheet.com/articles/git-undo-commit-reset-revert-reflog-guide/) — Learn how to undo a Git commit safely using git reset --soft, git reset --hard, git revert, git restore --staged, and git reflog recovery commands.
+- [**Linux Bash Essential Commands & Safe One-Liners Cheat Sheet**](https://deskcheatsheet.com/articles/bash-essential-commands-one-liners-cheat-sheet/) — Master essential Linux Bash commands and safe one-liners with find, grep, du, xargs, and strict error-handling patterns.
 - [**VS Code Keyboard Shortcuts Cheat Sheet: Editing, Navigation & Multi-Cursor**](https://deskcheatsheet.com/articles/vs-code-keyboard-shortcuts-cheat-sheet-windows-mac/) — Master VS Code keyboard shortcuts for Windows, Linux, and macOS with tables for navigation, line editing, multi-cursor selection, and keybindings.
 - [**VS Code Multi-Cursor & Column Editing Cheat Sheet (Edit 100 Lines Fast)**](https://deskcheatsheet.com/articles/vs-code-multi-cursor-column-selection-guide/) — Master VS Code multi-cursor editing, column selections, and keyboard shortcuts to edit 100 lines at once. Speed up your coding workflow instantly.
 - [**VS Code Terminal, Git & Debugging Shortcuts Cheat Sheet**](https://deskcheatsheet.com/articles/vs-code-integrated-terminal-debugging-shortcuts/) — Master VS Code with this high-density cheat sheet for integrated terminal management, Git shortcuts, and advanced launch.json debugging.
@@ -131,5 +133,5 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 
 ---
 
-_Automatically synced from [DeskCheatSheet](https://deskcheatsheet.com/) on 2026-12-28 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.com/contact/)._
-<!-- deskcheatsheet-catalog-hash:19abaf05bc56abb7 -->
+_Automatically synced from [DeskCheatSheet](https://deskcheatsheet.com/) on 2026-12-29 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.com/contact/)._
+<!-- deskcheatsheet-catalog-hash:31dc28caab3a346c -->
