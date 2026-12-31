@@ -2,16 +2,16 @@
 
 > Curated, automatically updated index of free browser-based utilities and zero-fluff desk cheat sheets from [**DeskCheatSheet**](https://deskcheatsheet.com/) covering Excel formulas, Google Sheets, Windows 11 PowerShell fixes, SQL & Regex, VS Code & Terminal, and practical workplace AI prompts.
 
-**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **15 Interactive Tools** · **50 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
+**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **15 Interactive Tools** · **52 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
 
 ## Contents
 
 - [Free Browser-Based Interactive Tools](#free-browser-based-interactive-tools)
 - [Excel Formulas (9)](#excel-formulas)
-- [Google Sheets (8)](#google-sheets)
+- [Google Sheets (9)](#google-sheets)
 - [Windows 11 Fixes & PowerShell (9)](#windows-11-fixes-powershell)
 - [SQL & Regex (8)](#sql-regex)
-- [VS Code & Terminal (7)](#vs-code-terminal)
+- [VS Code & Terminal (8)](#vs-code-terminal)
 - [Workplace AI Prompts (9)](#workplace-ai-prompts)
 - [RSS Feeds, Sitemap & LLM Index](#rss-feeds-sitemap--llm-index)
 
@@ -57,6 +57,7 @@ _Copy-ready syntax tables, examples, and fixes for XLOOKUP, INDEX MATCH, SUMIFS,
 
 _Practical Google Sheets reference for QUERY, IMPORTRANGE, ARRAYFORMULA, REGEXEXTRACT, and formula troubleshooting._ — [Browse all Google Sheets guides](https://deskcheatsheet.com/google-sheets/)
 
+- [**Fix #N/A, #REF!, #VALUE! & #NAME? Errors in Google Sheets**](https://deskcheatsheet.com/articles/google-sheets-fix-na-ref-value-name-errors/) — Quickly diagnose and fix #N/A, #REF!, #VALUE!, and #NAME? formula errors in Google Sheets with copy-ready IFERROR, XLOOKUP, and cleanup formulas.
 - [**Fix Google Sheets #ERROR! Formula Parse Error (Commas vs Semicolons)**](https://deskcheatsheet.com/articles/google-sheets-fix-formula-parse-error-semicolon/) — Fix Google Sheets #ERROR! Formula parse error caused by commas vs semicolons. Compare locale syntax, adjust sheet settings, and replace separators safely.
 - [**Fix Google Sheets #REF! Array Result Was Not Expanded Error**](https://deskcheatsheet.com/articles/google-sheets-fix-arrayformula-not-expanding-ref/) — Fix the Google Sheets #REF! Array result was not expanded error fast. Clear blocking cells, bound ARRAYFORMULA ranges, and resolve FILTER conflicts.
 - [**Fix Google Sheets IMPORTRANGE Internal Error, #REF! & Stuck Loading**](https://deskcheatsheet.com/articles/google-sheets-fix-importrange-internal-error-ref/) — Resolve Google Sheets IMPORTRANGE internal error, #REF!, and stuck Loading states with quick fixes, cell-limit checks, and Query workarounds.
@@ -101,6 +102,7 @@ _Fast keyboard shortcuts for VS Code plus safe one-liners for Git, Bash, PowerSh
 - [**Git Everyday Commands Cheat Sheet: Branch, Stash, Rebase & Log**](https://deskcheatsheet.com/articles/git-commands-cheat-sheet-everyday-workflow/) — Master everyday Git workflows with this concise cheat sheet covering branches, stashing, interactive rebasing, log filtering, and cherry-picking.
 - [**Git Undo Cheat Sheet: Soft Reset, Hard Reset, Revert & Reflog Recovery**](https://deskcheatsheet.com/articles/git-undo-commit-reset-revert-reflog-guide/) — Learn how to undo a Git commit safely using git reset --soft, git reset --hard, git revert, git restore --staged, and git reflog recovery commands.
 - [**Linux Bash Essential Commands & Safe One-Liners Cheat Sheet**](https://deskcheatsheet.com/articles/bash-essential-commands-one-liners-cheat-sheet/) — Master essential Linux Bash commands and safe one-liners with find, grep, du, xargs, and strict error-handling patterns.
+- [**PowerShell Essential Commands Cheat Sheet for Windows 11 Admins**](https://deskcheatsheet.com/articles/powershell-essential-commands-cheat-sheet-windows-11/) — Master essential PowerShell commands for Windows 11. Learn to manage files, processes, and network connections with efficiency and safety.
 - [**VS Code Keyboard Shortcuts Cheat Sheet: Editing, Navigation & Multi-Cursor**](https://deskcheatsheet.com/articles/vs-code-keyboard-shortcuts-cheat-sheet-windows-mac/) — Master VS Code keyboard shortcuts for Windows, Linux, and macOS with tables for navigation, line editing, multi-cursor selection, and keybindings.
 - [**VS Code Multi-Cursor & Column Editing Cheat Sheet (Edit 100 Lines Fast)**](https://deskcheatsheet.com/articles/vs-code-multi-cursor-column-selection-guide/) — Master VS Code multi-cursor editing, column selections, and keyboard shortcuts to edit 100 lines at once. Speed up your coding workflow instantly.
 - [**VS Code Terminal, Git & Debugging Shortcuts Cheat Sheet**](https://deskcheatsheet.com/articles/vs-code-integrated-terminal-debugging-shortcuts/) — Master VS Code with this high-density cheat sheet for integrated terminal management, Git shortcuts, and advanced launch.json debugging.
@@ -135,5 +137,5 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 
 ---
 
-_Automatically synced from [DeskCheatSheet](https://deskcheatsheet.com/) on 2026-12-29 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.com/contact/)._
-<!-- deskcheatsheet-catalog-hash:fad470aa65cbbb27 -->
+_Automatically synced from [DeskCheatSheet](https://deskcheatsheet.com/) on 2026-12-31 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.com/contact/)._
+<!-- deskcheatsheet-catalog-hash:e282ab7493abcf79 -->
