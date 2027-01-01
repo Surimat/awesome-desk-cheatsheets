@@ -2,7 +2,7 @@
 
 > Curated, automatically updated index of free browser-based utilities and zero-fluff desk cheat sheets from [**DeskCheatSheet**](https://deskcheatsheet.com/) covering Excel formulas, Google Sheets, Windows 11 PowerShell fixes, SQL & Regex, VS Code & Terminal, and practical workplace AI prompts.
 
-**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **15 Interactive Tools** · **52 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
+**Live Directory:** [https://deskcheatsheet.com/](https://deskcheatsheet.com/) · **15 Interactive Tools** · **53 Copy-Paste Cheat Sheets** · **6 Categories** · **100% Client-Side (No Login Required)**
 
 ## Contents
 
@@ -10,7 +10,7 @@
 - [Excel Formulas (9)](#excel-formulas)
 - [Google Sheets (9)](#google-sheets)
 - [Windows 11 Fixes & PowerShell (9)](#windows-11-fixes-powershell)
-- [SQL & Regex (8)](#sql-regex)
+- [SQL & Regex (9)](#sql-regex)
 - [VS Code & Terminal (8)](#vs-code-terminal)
 - [Workplace AI Prompts (9)](#workplace-ai-prompts)
 - [RSS Feeds, Sitemap & LLM Index](#rss-feeds-sitemap--llm-index)
@@ -92,6 +92,7 @@ _Instant reference for SQL JOINs, window functions, CTEs, query debugging, and c
 - [**SQL GROUP BY, HAVING, ROLLUP & Conditional Aggregation Cheat Sheet**](https://deskcheatsheet.com/articles/sql-group-by-having-rollup-cheat-sheet/) — Master advanced SQL aggregation using GROUP BY, HAVING filters, ROLLUP subtotals, and conditional CASE WHEN metrics for efficient reporting.
 - [**SQL JOINs Cheat Sheet: INNER, LEFT, RIGHT, FULL & Anti-Join Examples**](https://deskcheatsheet.com/articles/sql-joins-complete-cheat-sheet-examples/) — Master SQL JOINs with this copy-ready cheat sheet covering INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, and anti-join examples plus common pitfalls.
 - [**SQL NULL Handling Cheat Sheet: COALESCE, NULLIF & IS DISTINCT FROM**](https://deskcheatsheet.com/articles/sql-null-coalesce-nullif-three-valued-logic/) — Master SQL NULL handling with this concise guide to COALESCE, NULLIF, and IS DISTINCT FROM. Learn how to manage three-valued logic in your queries.
+- [**SQL String Functions Cheat Sheet: CONCAT, SUBSTRING, SPLIT_PART & TRIM**](https://deskcheatsheet.com/articles/sql-string-functions-split-trim-substring-regex/) — Copy-ready SQL string functions cheat sheet covering CONCAT, SUBSTRING, SPLIT_PART, TRIM, REPLACE, and REGEXP_REPLACE for PostgreSQL 17/18.
 - [**SQL Window Functions Cheat Sheet: ROW_NUMBER, RANK, LAG & Running Totals**](https://deskcheatsheet.com/articles/sql-window-functions-row-number-rank-lag-lead/) — Master SQL window functions quickly with this cheat sheet covering OVER, PARTITION BY, ROW_NUMBER, DENSE_RANK, LAG, and running totals.
 
 ## VS Code & Terminal
@@ -137,5 +138,5 @@ _Structured, anti-fluff prompt templates for Excel analysis, SQL debugging, slid
 
 ---
 
-_Automatically synced from [DeskCheatSheet](https://deskcheatsheet.com/) on 2026-12-31 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.com/contact/)._
-<!-- deskcheatsheet-catalog-hash:e282ab7493abcf79 -->
+_Automatically synced from [DeskCheatSheet](https://deskcheatsheet.com/) on 2027-01-01 (UTC). Have a formula, PowerShell one-liner, or browser tool idea? [Submit a request](https://deskcheatsheet.com/contact/)._
+<!-- deskcheatsheet-catalog-hash:5c4c6f1c3c58949f -->
